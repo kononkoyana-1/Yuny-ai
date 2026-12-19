@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /settings
+Disallow: /study
+Disallow: /accept-terms
+Disallow: /reset-password
+Disallow: /billing
+Disallow: /share
+Disallow: /invite
+Disallow: /student
+Disallow: /teacher-lesson
+Disallow: /my-texts
+Disallow: /folder
+Disallow: /home
+Disallow: /sign-in
+
+User-agent: Yandex
+Allow: /
+Disallow: /admin
+Disallow: /settings
+Disallow: /study
+Disallow: /accept-terms
+Disallow: /reset-password
+Disallow: /billing
+Disallow: /share
+Disallow: /invite
+Disallow: /student
+Disallow: /teacher-lesson
+Disallow: /my-texts
+Disallow: /folder
+Disallow: /home
+Disallow: /sign-in
+Clean-param: from&utm_source&utm_medium&utm_campaign&utm_content&utm_term /
+
+Sitemap: https://yuny-ai.ru/sitemap.xml
